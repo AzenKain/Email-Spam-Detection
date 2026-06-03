@@ -1,0 +1,19 @@
+[project]
+name = "btl_dl"
+version = "0.1.0"
+description = "Phát hiện Spam trong Email bằng LSTM (PyTorch)"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pandas",
+    "nltk",
+    "matplotlib",
+    "torch",
+    "scikit-learn",
+    "wordcloud",
+    "seaborn",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
